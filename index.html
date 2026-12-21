@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#060b13;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.08);--ink:#f2f7fd;--muted:#8fa3b8;--gold:#e0bb6a;--green:#25d366}
+:root{--bg:#060b13;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.08);--ink:#f2f7fd;--muted:#8fa3b8;--gold:#e0bb6a;--green:#1da851}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -24,7 +24,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(6,11,19,.72);backdrop-fi
 .links a{position:relative;padding:5px 0}
 .links a::after{content:"";position:absolute;right:0;bottom:0;height:2px;width:0;background:linear-gradient(90deg,var(--gold),transparent);transition:.28s}
 .links a:hover{color:#fff}.links a:hover::after{width:100%}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:13.5px;padding:13px 22px;border-radius:13px;background:linear-gradient(180deg,#2ee06f,#1fbf5b);color:#03230f;box-shadow:0 14px 34px -16px rgba(37,211,102,.9),inset 0 1px 0 rgba(255,255,255,.35);transition:.2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:13.5px;padding:13px 22px;border-radius:13px;background:linear-gradient(180deg,#1fa85a,#137a3c);color:#03230f;box-shadow:0 14px 34px -16px rgba(29,168,81,.75),inset 0 1px 0 rgba(255,255,255,.35);transition:.2s}
 .btn:hover{transform:translateY(-1px)}
 .btn.line{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.16);box-shadow:none}
 .btn.line:hover{border-color:var(--gold);color:var(--gold)}
@@ -94,13 +94,13 @@ details p{margin-top:11px;font-size:13px;color:var(--muted);font-weight:600}
 .contact{position:relative;z-index:1;background:linear-gradient(180deg,rgba(224,187,106,.07),transparent 60%);border-top:1px solid var(--line)}
 .contact-in{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start;padding:66px 22px}
 .cline{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px dashed var(--line);font-size:13.5px;font-weight:600}
-.cline i{width:34px;height:34px;border-radius:10px;background:rgba(37,211,102,.12);border:1px solid rgba(37,211,102,.2);color:var(--green);display:grid;place-items:center;font-style:normal;flex:none}
+.cline i{width:34px;height:34px;border-radius:10px;background:rgba(29,168,81,.14);border:1px solid rgba(29,168,81,.28);color:var(--green);display:grid;place-items:center;font-style:normal;flex:none}
 form{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:12px;box-shadow:0 40px 80px -60px #000}
 label{font-size:11.5px;color:var(--muted);font-weight:700;display:block;margin-bottom:5px}
 input,textarea,select{font-family:inherit;font-size:13.5px;font-weight:600;padding:12px 14px;border-radius:11px;border:1px solid var(--line);background:rgba(4,9,15,.75);color:#fff;width:100%}
 input:focus,textarea:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(224,187,106,.12)}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:11px}
-button{font-family:inherit;font-size:14.5px;font-weight:900;border:0;border-radius:12px;padding:14px;background:linear-gradient(180deg,#2ee06f,#1fbf5b);color:#03230f;cursor:pointer;box-shadow:0 14px 30px -16px rgba(37,211,102,.9)}
+button{font-family:inherit;font-size:14.5px;font-weight:900;border:0;border-radius:12px;padding:14px;background:linear-gradient(180deg,#1fa85a,#137a3c);color:#03230f;cursor:pointer;box-shadow:0 14px 30px -16px rgba(29,168,81,.75)}
 footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:12px;font-weight:600}
 .fbar{display:none}
 @media(max-width:940px){
@@ -116,12 +116,12 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:26px
 @media(max-width:520px){.grid4,.grid5,.cov,.work{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
 
 .shaft{display:flex;flex-direction:column;gap:14px}
-.lift{position:relative;border-radius:18px;border:1px solid var(--line);background:linear-gradient(180deg,#0e1c2c,#0a1522);padding:18px;display:flex;align-items:center;justify-content:center;gap:22px;min-height:250px;box-shadow:inset 0 0 60px rgba(0,0,0,.6)}
+.lift{position:relative;overflow:hidden;border-radius:18px;border:1px solid var(--line);background:linear-gradient(180deg,#0e1c2c,#0a1522);padding:44px 18px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:22px;min-height:250px;box-shadow:inset 0 0 60px rgba(0,0,0,.6)}
 .lift::before{content:"";position:absolute;inset:8px;border-radius:13px;border:1px solid rgba(255,255,255,.06)}
 .display{position:absolute;top:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;background:#050a11;border:1px solid rgba(224,187,106,.35);border-radius:10px;padding:6px 16px;box-shadow:0 0 24px -6px rgba(224,187,106,.7)}
 .display .dir{color:var(--gold);font-size:12px}
 .display .num{font-size:20px;font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}
-.doors2{display:flex;gap:5px;width:150px;height:170px;border-radius:8px;overflow:hidden;background:#060d16;border:1px solid rgba(255,255,255,.12);margin-top:26px;box-shadow:inset 0 0 40px rgba(0,0,0,.8)}
+.doors2{display:flex;gap:5px;width:150px;height:170px;border-radius:8px;overflow:hidden;background:#060d16;border:1px solid rgba(255,255,255,.12);margin-top:6px;box-shadow:inset 0 0 40px rgba(0,0,0,.8)}
 .doors2 i{flex:1;background:linear-gradient(100deg,#2b4763 0%,#1a2c40 45%,#22394f 100%);animation:slide2 5s ease-in-out infinite}
 .doors2 i:last-child{animation-delay:.05s}
 @keyframes slide2{0%,36%{transform:translateX(0)}52%,70%{transform:translateX(-44%)}86%,100%{transform:translateX(0)}}
@@ -155,6 +155,18 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:26px
 .split li b{color:#fff;font-weight:800}
 @media(max-width:940px){.split{grid-template-columns:1fr}.split img{height:230px}}
 
+
+@media(max-width:620px){
+ .lift{flex-direction:column;gap:16px;min-height:0;padding:18px 16px}
+ .display{position:static;transform:none;align-self:center}
+ .doors2{width:118px;height:142px;margin-top:0}
+ .panel{width:100%;grid-template-columns:repeat(6,1fr);justify-items:center}
+ .liftnote{font-size:11.5px}
+}
+@media(max-width:520px){
+ .band-in h3{font-size:15px}
+ .band-in p{font-size:11.5px;line-height:1.7}
+}
 </style>
 </head>
 <body>
@@ -317,10 +329,10 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:26px
     <div class="eyebrow">تواصل</div>
     <h2>اطلب معاينة مجانية</h2>
     <p class="sub">املأ الأربع خانات، والطلب يتبعت على واتساب جاهز.</p>
-    <div class="cline"><i>✆</i> واتساب: <span dir="ltr">0100 000 0000</span></div>
+    <div class="cline"><i>✆</i> واتساب: <span dir="ltr" id="waNum">0100 000 0000</span></div>
     <div class="cline"><i>◷</i> السبت – الخميس، ٩ ص – ٦ م</div>
     <div class="cline"><i>◉</i> القاهرة والجيزة وبعض المحافظات</div>
-    <div style="margin-top:22px"><a class="btn" href="https://wa.me/201000000000">كلّمنا على واتساب</a></div>
+    <div style="margin-top:22px"><a class="btn" data-wa="chat" href="https://wa.me/201000000000">كلّمنا على واتساب</a></div>
   </div>
   <form id="f" onsubmit="return go(event)">
     <div class="row2">
@@ -342,17 +354,25 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:26px
 
 <div class="fbar">
   <a class="btn" href="#contact">اطلب معاينة</a>
-  <a class="btn line" href="tel:+201000000000">اتصل</a>
+  <a class="btn line" data-wa="tel" href="tel:+201000000000">اتصل</a>
 </div>
 
 <script>
+var WA='201000000000';
+function waText(){return '0'+WA.slice(2,5)+' '+WA.slice(5,8)+' '+WA.slice(8)}
+function waSync(){
+  var n=document.getElementById('waNum'); if(n){n.textContent=waText()}
+  var c=document.querySelector('[data-wa="chat"]'); if(c){c.href='https://wa.me/'+WA}
+  var t=document.querySelector('[data-wa="tel"]'); if(t){t.href='tel:+'+WA}
+}
+document.addEventListener('DOMContentLoaded',waSync);
 function go(e){
   e.preventDefault();
   var g=function(id){return encodeURIComponent(document.getElementById(id).value)};
   var msg='طلب معاينة مصعد%0Aنوع المبنى: '+g('type')+'%0Aعدد الأدوار: '+g('floors')+'%0Aالمحافظة: '+g('gov')+'%0Aالموبايل: '+g('phone');
   var n=document.getElementById('note').value;
   if(n){msg+='%0Aتفاصيل: '+encodeURIComponent(n)}
-  window.location.href='https://wa.me/201000000000?text='+msg;
+  window.location.href='https://wa.me/'+WA+'?text='+msg;
   return false;
 }
 
